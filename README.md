@@ -30,7 +30,7 @@ Sebelum menjalankan kode di repository ini, pastikan:
 1. Clone atau download repository ini:
    - Via Git:
      ```bash
-     git clone https://github.com/USERNAME/uts-pemweb-xss-comment-php.git
+     git clone https://github.com/USERNAME/uts.git
      ```
    - Atau download ZIP lalu extract.
 
@@ -54,8 +54,7 @@ Jika kamu punya PHP CLI terinstall:
 
 1. Buka terminal / command prompt di folder repository:
    ```bash
-   cd uts-pemweb-xss-comment-php
-   php -S localhost:8000
+   cd uts -S localhost:8000
    ```
 
 2. Buka browser dan akses:
